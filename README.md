@@ -12,3 +12,12 @@ with open() and also try except block for error handling I think i did greate jo
 I made the program in VS Code and git/github for publishing.
 
 ## Features:
+1. __Add student:__ You can register new students with their name, age and marks
+2. __View students:__ You can View all students u added with their unique IDs
+3. __Search students:__ You can find or search students by their IDs
+4. __Update student:__ You can update student's name, age and marks
+5. __Delete students:__ You can remove a student using their IDs
+6. __Input validation:__ Prevent invalid names, age and marks
+7. __Permanent data storage:__ Automatically save student records in `RECORD.txt` when exiting
+8. __Load saved records:__ Restore previously saved student records when the program starts
+9. __Invalid record handling:__ Skip corrupted or invalid records when loading saved data
