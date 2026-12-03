@@ -21,3 +21,10 @@ I made the program in VS Code and git/github for publishing.
 7. __Permanent data storage:__ Automatically save student records in `RECORD.txt` when exiting
 8. __Load saved records:__ Restore previously saved student records when the program starts
 9. __Invalid record handling:__ Skip corrupted or invalid records when loading saved data
+
+## Demo of my project:
+
+
+https://github.com/user-attachments/assets/9ce758d7-84e5-4b10-a50d-96a584b7b0bb
+
+
