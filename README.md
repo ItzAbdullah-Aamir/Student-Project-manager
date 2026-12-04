@@ -28,3 +28,8 @@ I made the program in VS Code and git/github for publishing.
 https://github.com/user-attachments/assets/9ce758d7-84e5-4b10-a50d-96a584b7b0bb
 
 
+## How to Contribute:
+1. You can **fork the repository** on GitHub to make your own copy
+2. **Add your changes or new features** for example:
+   - You can add a grade calculation feature
+   - You can add more information about the students like subjects e.t.c.
