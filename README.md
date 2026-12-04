@@ -47,3 +47,11 @@ https://github.com/user-attachments/assets/9ce758d7-84e5-4b10-a50d-96a584b7b0bb
   - U can download or clone my repository `git clone https://github.com/ItzAbdullah-Aamir/Student-Project-manager`
   - Open the project folder in a terminal or VS Code and run (python Student-Project-manager.py) to start
     taking orders
+
+## What I learnt:
+So this program is similar to the last program but I learned more things in this and practiced:
+ - Dictionaries and nested dictionaries
+ - Practiced file handling basics and learned more about file handling
+ - I learned and practiced Error handling this is the most error handling I ever wrote in a program
+ - I learned and practiced Try-except block to help me with error handling
+
