@@ -33,3 +33,4 @@ https://github.com/user-attachments/assets/9ce758d7-84e5-4b10-a50d-96a584b7b0bb
 2. **Add your changes or new features** for example:
    - You can add a grade calculation feature
    - You can add more information about the students like subjects e.t.c.
+3. **Open a Pull Request** so I can review and merge ur updates
