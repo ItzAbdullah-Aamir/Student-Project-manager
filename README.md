@@ -34,3 +34,16 @@ https://github.com/user-attachments/assets/9ce758d7-84e5-4b10-a50d-96a584b7b0bb
    - You can add a grade calculation feature
    - You can add more information about the students like subjects e.t.c.
 3. **Open a Pull Request** so I can review and merge ur updates
+
+### 1. RUN ONLINE IN YOUR BROWSER: 
+  IF U WANT TO RUN THE CODE YOURSELF YOU CAN CLICK THE LINK BELOW(i also provided it in demo link with my project in phantom):
+
+  https://colab.research.google.com/drive/17SvW9IhXT0QbWF3oj9zJuNhQViMGp0OM?usp=sharing
+
+  U CAN RUN IT BY CLICKING ON THE PLAY BUTTON AND ALSO CUSTOMIZE IT IF U WANT TO.
+
+### 2. RUN LOCALLY ON YOUR COMPUTER:
+  - For this python-3 should be installed on ur platform
+  - U can download or clone my repository `git clone https://github.com/ItzAbdullah-Aamir/Roger-s-Cafe`
+  - Open the project folder in a terminal or VS Code and run (python Rogers_cafe.py) to start
+    taking orders
